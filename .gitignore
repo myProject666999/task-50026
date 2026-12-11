@@ -4,3 +4,7 @@
 *.key
 secrets/
 *.token
+.tmp/
+build/
+__pycache__/
+*.pyc
